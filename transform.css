@@ -1,0 +1,17 @@
+.slide-text {
+    font-size: 55px;
+    animation: slide 15s infinite;
+    background-color: blue;
+    text-decoration: beige;
+    text-shadow:  0 15px 35px  rgb(0, 0, 0);
+    text-align: center;
+    border-radius: 29px;
+
+}
+@keyframes slide{
+    from { transform: translatey(-200px);}
+    to  {transform: translatey(400px);}
+}
+body{
+    background-color: antiquewhite;
+}

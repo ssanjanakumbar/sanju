@@ -1,0 +1,30 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: rgb(166, 137, 103);
+}
+.profile-card{
+   background-color: beige;
+    border-radius: 40px;
+    text-align: center;
+    padding: 50px;    
+}
+.profile-card img{
+    border-radius: 290px;
+    width: 120px;
+    height: 120px;
+
+}
+.profile-card:hover{
+    background-color: rgb(90, 90, 82);
+    box-shadow: 0 15px 35px rgb(0, 0, 0);
+    transform: translate(-8px);
+}
+.profile-card button{
+    background-color: antiquewhite;
+    box-shadow: 0 15px 35px  rgb(0, 0, 0);
+    transform: translate(-15px);
+
+}
